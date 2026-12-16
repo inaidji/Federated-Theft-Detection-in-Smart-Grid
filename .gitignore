@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+data/raw/*.csv
+data/raw/*.xls
+data/series_cache.npz
+paper_outputs/
+results/logs/
+*.tmp

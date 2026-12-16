@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "Federated learning for electricity theft detection: code and results"
+type: software
+license: MIT
+# [AUTHORS] replace with the author list, e.g.
+#   - family-names: "Surname"
+#     given-names: "Given"
+#     affiliation: "..."
+authors:
+  - name: "[AUTHORS]"
+repository-code: "https://github.com/inaidji/Federated-Theft-Detection-in-Smart-Grid"
+preferred-citation:
+  type: article
+  title: "[FINAL TITLE]"
+  journal: "Energy Conversion and Management: X"
+  year: 2027
+  doi: "[DOI]"
+  authors:
+    - name: "[AUTHORS]"

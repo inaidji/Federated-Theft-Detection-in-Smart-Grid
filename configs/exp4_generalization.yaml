@@ -1,0 +1,11 @@
+# E4 - generalization to unseen buildings, sites, later periods and unseen theft types
+exp: exp4_generalization
+rounds: 100
+partition: natural
+grid:
+  seed: [0, 1, 2]
+  algo: [fedavg, fedprox, fedadam, trimmed, centralized]
+variants:
+  - {split: later_period}
+  - {split: leave_type_out}
+  - {split: leave_site_out}

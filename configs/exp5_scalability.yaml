@@ -1,0 +1,11 @@
+# E5 - scalability: more clients, participation, client failures
+exp: exp5_scalability
+rounds: 100
+grid:
+  seed: [0, 1, 2]
+  algo: [fedavg, trimmed]
+variants:
+  - {partition: iid, num_clients: 128, clients_per_round: 32}
+  - {partition: iid, num_clients: 256, clients_per_round: 32}
+  - {partition: natural, dropout_rate: 0.1}
+  - {partition: natural, dropout_rate: 0.3}

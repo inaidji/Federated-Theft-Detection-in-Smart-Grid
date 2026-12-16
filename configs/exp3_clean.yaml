@@ -1,0 +1,13 @@
+# E3b - attack-free references (60 rounds) for all six rules
+exp: exp3_robustness
+rounds: 60
+partition: natural
+grid:
+  seed: [0, 1, 2]
+variants:
+  - {algo: fedavg}
+  - {algo: trimmed, trim_beta: 0.3}
+  - {algo: median}
+  - {algo: krum, krum_f: 5}
+  - {algo: fedprox}
+  - {algo: fedadam}

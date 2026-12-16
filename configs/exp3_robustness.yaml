@@ -1,0 +1,15 @@
+# E3 - Byzantine / poisoning robustness
+exp: exp3_robustness
+rounds: 60
+partition: natural
+grid:
+  seed: [0, 1, 2]
+  attack: [label_flip, sign_flip, gaussian]
+  malicious_frac: [0.1, 0.2, 0.3]
+variants:
+  - {algo: fedavg}
+  - {algo: fedprox}
+  - {algo: fedadam}
+  - {algo: trimmed, trim_beta: 0.3}
+  - {algo: median}
+  - {algo: krum, krum_f: 5}

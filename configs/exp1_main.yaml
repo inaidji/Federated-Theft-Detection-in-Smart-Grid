@@ -1,0 +1,12 @@
+# E1 - main comparison
+# 4 aggregation rules x 4 heterogeneity regimes x 5 seeds, identical global test set.
+exp: exp1_main
+rounds: 100
+grid:
+  algo: [fedavg, fedprox, fedadam, trimmed]
+  seed: [0, 1, 2, 3, 4]
+variants:
+  - {partition: iid, num_clients: 64}
+  - {partition: natural}
+  - {partition: dirichlet, alpha: 1.0, num_clients: 64}
+  - {partition: dirichlet, alpha: 0.1, num_clients: 64}

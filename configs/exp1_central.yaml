@@ -1,0 +1,5 @@
+# E1b - centralized upper reference (same split, model, test set)
+exp: exp1_main
+algo: centralized
+grid:
+  seed: [0, 1, 2, 3, 4]

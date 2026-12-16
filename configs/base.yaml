@@ -1,0 +1,18 @@
+# Default protocol used for every experiment unless overridden.
+raw_dir: data/raw
+out_dir: results
+window: 24
+train_stride: 1
+eval_stride: 1
+split: week_blocked
+partition: natural
+clients_per_round: 16
+rounds: 100
+local_epochs: 2
+batch_size: 64
+lr: 0.001
+mu: 0.01
+server_lr: 0.01
+tau: 0.001
+trim_beta: 0.1
+test_every: 10

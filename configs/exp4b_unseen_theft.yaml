@@ -1,0 +1,8 @@
+# E4b - leave-one-theft-type-out: the type is absent from all training windows
+exp: exp4_generalization
+rounds: 100
+partition: natural
+grid:
+  seed: [0, 1, 2]
+  algo: [fedavg, trimmed, centralized]
+  exclude_theft_train: [[1], [2], [3], [4], [5], [6]]

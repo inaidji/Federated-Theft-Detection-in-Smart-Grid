@@ -1,0 +1,10 @@
+# E6 - client-level differential privacy; dp_clip set from measured update norms
+exp: exp6_privacy
+rounds: 100
+partition: natural
+algo: fedavg
+clients_per_round: 16
+dp_clip: 3.0   # ~60% of the median client update norm measured in a pilot (~5)
+grid:
+  seed: [0, 1, 2]
+  dp_noise_multiplier: [0.5, 1.0, 2.0, 3.0]

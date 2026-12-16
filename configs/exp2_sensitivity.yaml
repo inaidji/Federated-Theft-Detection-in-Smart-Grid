@@ -1,0 +1,19 @@
+# E2 - hyperparameter sensitivity: mu, server eta, trimming beta, participation K
+exp: exp2_sensitivity
+rounds: 100
+grid:
+  seed: [0, 1, 2]
+  partition: [natural, dirichlet]
+  alpha: [0.1]
+variants:
+  - {algo: fedprox, mu: 0.001}
+  - {algo: fedprox, mu: 0.1}
+  - {algo: fedprox, mu: 1.0}
+  - {algo: fedadam, server_lr: 0.001}
+  - {algo: fedadam, server_lr: 0.1}
+  - {algo: fedadam, server_lr: 0.01, bias_correction: true}
+  - {algo: trimmed, trim_beta: 0.2}
+  - {algo: trimmed, trim_beta: 0.3}
+  - {algo: fedavg, clients_per_round: 8}
+  - {algo: fedavg, clients_per_round: 32}
+  - {algo: trimmed, clients_per_round: 32}
