@@ -1,5 +1,7 @@
 # Federated learning for electricity theft detection: a leakage-free benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25302647.svg)](https://doi.org/10.5281/zenodo.25302647)
+
 This repository contains the code, configurations and per-run results for the paper:
 
 > [AUTHORS]. *[FINAL TITLE]*. Energy Conversion and Management: X, [YEAR]. DOI: [DOI]
@@ -104,4 +106,4 @@ Each run produces `results/<experiment>/<run>.json` with:
 
 ## 7. Licence and citation
 
-The code is released under the MIT licence (see `LICENSE`). The result files are released under CC BY 4.0. If you use this work, please cite the paper (see `CITATION.cff`) and the TDD2022 dataset.
+The code is released under the MIT licence (see `LICENSE`). The result files are released under CC BY 4.0. If you use this work, please cite the paper (see `CITATION.cff`), this archive (doi:10.5281/zenodo.25302647) and the TDD2022 dataset.
